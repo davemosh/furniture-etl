@@ -1,0 +1,23 @@
+product_id,name,category,list_price_tzs,unit_cost_tzs
+MB-1001,3-Seater Sofa,Living Room,1450000,759000
+MB-1002,2-Seater Sofa,Living Room,980000,588000
+MB-1003,Coffee Table,Living Room,320000,192000
+MB-1004,TV Stand,Living Room,410000,275000
+MB-1005,Armchair,Living Room,520000,270000
+MB-1006,Side Table,Living Room,150000,81000
+MB-1007,Queen Bed Frame,Bedroom,890000,551000
+MB-1008,King Bed Frame,Bedroom,1150000,703000
+MB-1009,Wardrobe 3-Door,Bedroom,1280000,840000
+MB-1010,Bedside Table,Bedroom,180000,109000
+MB-1011,Dressing Table,Bedroom,540000,348000
+MB-1012,Dining Table 6-Seater,Dining,1350000,882000
+MB-1013,Dining Chair,Dining,140000,91000
+MB-1014,Sideboard,Dining,760000,469000
+MB-1015,Bar Stool,Dining,120000,65000
+MB-1016,Office Desk,Office,620000,386000
+MB-1017,Ergonomic Chair,Office,480000,250000
+MB-1018,Bookshelf,Office,390000,258000
+MB-1019,Filing Cabinet,Office,350000,206000
+MB-1020,Garden Bench,Outdoor,430000,285000
+MB-1021,Patio Set 4-Piece,Outdoor,1650000,1051000
+MB-1022,Sun Lounger,Outdoor,380000,241000

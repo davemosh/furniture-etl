@@ -1,0 +1,430 @@
+receipt_no;date;branch;item;quantity;price_tsh;payment_method;salesperson
+R20308;02/12/2026;Dar;patio set 4-piece;2;1,650,000;Cash;Rashid
+R20194;23-11-26;ARUSHA;filing cabinet;1;TSh 350,000;M-Pesa;Amina
+R20331;14/11/2026;Arusha;GARDEN BENCH;2;TSh 430,000;Card;Peter
+R20312;05-12-26;Mwanza;Dining Table 6 seater;2;1350000;card;Asha
+R20054;30/11/2026;Mwanza;Filing Cabinet;2;350,000;M-Pesa;Rehema
+R20357;13/11/2026;Arusha;office desk;1;TZS 620,000;Cash;Rashid
+R20226;11/11/2026;ARUSHA;side table;1;TSh 150,000;M-Pesa;Rehema
+R20335;24/11/2026;mwanza;office desk;1;TZS 620,000;CASH;Asha
+R20380;20/11/2026;mwanza;KING BED FRAME;1;1,150,000;Card;Elias
+R20237;29-11-26;DSM Mikocheni;tv stand;4;410,000;card;Zawadi
+R20209;05-12-26;Dar;ERGONOMIC CHAIR;1;TSh 480,000;Tigo Pesa;Daudi
+R20287;07-11-26;mwanza;2 Seater Sofa;2;980,000;Tigo Pesa;Emmanuel
+R20124;07/11/2026;Mwanza;Ergonomic Chair;1;TSh 480,000;Tigo Pesa;Salim
+R20193;05/12/2026;mwanza;king bed frame;4;1150000;Card;Zawadi
+R20394;13/11/2026;Mwanza;ergonomic chair;2;480,000;Card;Baraka
+R20392;04/12/2026;Mwanza;2 seater sofa;1;TSh 980,000;card;Elias
+R20052;01-12-26;DSM Mikocheni;PATIO SET 4-PIECE;1;TZS 1,650,000;M-Pesa;Neema
+R20288;06-12-26;DSM Mikocheni;Bookshelf;1;TSh 390,000;CASH;Juma
+R20221;26/11/2026;Arusha;2 Seater Sofa;1;TZS 980,000;Tigo Pesa;Peter
+R20113;07/11/2026;Mwanza;Filing Cabinet;4;TSh 350,000;card;Hassan
+R20247;19/11/2026;Arusha;queen bed frame;1;TZS 890,000;card;Asha
+R20389;08-11-26;ARUSHA;2-SEATER SOFA;1;980,000;mpesa;Peter
+R20339;09-11-26;Dar;tv stand;4;TSh 410,000;cash;Daudi
+R20367;14/11/2026;Arusha;ergonomic chair;2;TSh 480,000;mpesa;Baraka
+R20175;15/11/2026;ARUSHA;misc item;2;TSh 140,000;card;Grace
+R20118;05/12/2026;DSM Mikocheni;patio set 4-piece;1;TZS 1,650,000;cash;Fatuma
+R20012;23/11/2026;Arusha;FILING CABINET;2;350,000;mpesa;Baraka
+R20084;14/11/2026;Dar;3-seater sofa;2;TZS 1,450,000;Cash;Joseph
+R20349;29-11-26;mwanza;Armchair;1;TSh 520,000;Card;Baraka
+R20206;29-11-26;Mwanza;TV STAND;1;410,000;mpesa;Juma
+R20340;09/11/2026;Mwanza;SUN LOUNGER;1;TZS 380,000;M-Pesa;Halima
+R20013;10-11-26;Dar;Bedside Table;4;TSh 180,000;Card;Rehema
+R20135;27-11-26;ARUSHA;BOOKSHELF;2;390,000;Cash;Amina
+R20112;28-11-26;DSM Mikocheni;bedside table;1;180000;card;Zawadi
+R20350;12/11/2026;DSM Mikocheni;Sideboard;1;TSh 760,000;card;Emmanuel
+R20418;12/11/2026;Dar;2-Seater Sofa;1;TZS 980,000;Card;Salim
+R20093;24-11-26;ARUSHA;Dressing Table;4;540000;CASH;Fatuma
+R20259;14/11/2026;ARUSHA;table;1;TSh 520,000;Cash;Halima
+R20003;10-11-26;ARUSHA;dressing table;1;540,000;cash;Zawadi
+R20217;20/11/2026;ARUSHA;3 Seater Sofa;1;1450000;Card;Baraka
+R20296;01-12-26;ARUSHA;patio set 4-piece;4;1650000;M-Pesa;Daudi
+R20412;26/11/2026;Mwanza;Side Table;1;TSh 150,000;card;Salim
+R20278;03/12/2026;Arusha;COFFEE TABLE;1;320,000;card;Amina
+R20183;02/12/2026;mwanza;2-SEATER SOFA;4;TSh 980,000;M-Pesa;Rehema
+R20317;13-11-26;Mwanza;BAR STOOL;1;120000;CASH;Peter
+R20304;yesterday;Arusha;Bookshelf;1;TSh 390,000;mpesa;Neema
+R20094;26/11/2026;Dar;Garden Bench;1;TZS 430,000;M-Pesa;Rehema
+R20174;19/11/2026;DSM Mikocheni;dining table 6-seater;1;1,350,000;cash;Fatuma
+R20162;15-11-26;mwanza;armchair;2;520000;Tigo Pesa;Neema
+R20270;20/11/2026;ARUSHA;Office Desk;1;620000;cash;Upendo
+R20284;17/11/2026;Mwanza;Garden Bench;1;430000;Card;Juma
+R20325;26/11/2026;mwanza;3 seater sofa;2;TSh 1,450,000;M-Pesa;Elias
+R20379;09-11-26;Dar;QUEEN BED FRAME;4;TSh 890,000;M-Pesa;Rehema
+R20182;08/11/2026;ARUSHA;Side Table;1;150,000;CASH;Juma
+R20121;15/11/2026;Arusha;Bedside Table;1;TZS 180,000;M-Pesa;Zawadi
+R20150;14-11-26;mwanza;BAR STOOL;4;TZS 120,000;mpesa;Halima
+R20319;25-11-26;Arusha;FILING CABINET;4;350000;Tigo Pesa;Hassan
+R20133;08/11/2026;Arusha;sun lounger;4;380,000;Card;Mwajuma
+R20388;03-12-26;mwanza;BEDSIDE TABLE;4;180000;Card;Emmanuel
+R20148;13/11/2026;Dar;COFFEE TABLE;1;320000;CASH;Rashid
+R20180;24/11/2026;Dar;side table;4;150000;Card;Rehema
+R20352;18/11/2026;Dar;BAR STOOL;1;120000;CASH;Daudi
+R20077;13/11/2026;DSM Mikocheni;3 seater sofa;1;TZS 1,450,000;cash;Rashid
+R20245;06/12/2026;Mwanza;DINING TABLE 6-SEATER;1;1350000;Tigo Pesa;Salim
+R20408;04-12-26;ARUSHA;Armchair;1;TSh 520,000;Cash;Emmanuel
+R20294;22/11/2026;Dar;TV Stand;4;410,000;cash;Peter
+R20202;04-12-26;Arusha;SUN LOUNGER;1;TZS 380,000;Cash;Fatuma
+R20073;18/11/2026;Dar;bedside table;1;TZS 180,000;Cash;Fatuma
+R20234;17/11/2026;Dar;armchair;1;TSh 520,000;mpesa;Fatuma
+R20406;02/12/2026;Mwanza;Dressing Table;1;540000;CASH;Grace
+R20375;30/11/2026;mwanza;Coffee Table;2;320000;M-Pesa;Rehema
+R20378;30/11/2026;ARUSHA;SIDE TABLE;1;150,000;mpesa;Neema
+R20097;11/11/2026;Mwanza;Wardrobe 3 Door;1;1,280,000;Card;Juma
+R20249;05/12/2026;ARUSHA;Dressing Table;1;TSh 540,000;mpesa;Joseph
+R20085;12/11/2026;Dar;3 seater sofa;2;1450000;Tigo Pesa;Joseph
+R20059;07/11/2026;Arusha;DINING CHAIR;1;140000;Cash;Joseph
+R20071;09/11/2026;Dar;Dining Table 6 seater;4;1350000;cash;Mwajuma
+R20200;03-12-26;ARUSHA;Dressing Table;4;540000;M-Pesa;Upendo
+R20007;09-11-26;ARUSHA;OFFICE DESK;4;TZS 620,000;cash;Juma
+R20173;26-11-26;DSM Mikocheni;PATIO SET 4-PIECE;2;TZS 1,650,000;Tigo Pesa;Mwajuma
+R20218;18/11/2026;Arusha;coffee table;1;320000;Card;Grace
+R20169;01/12/2026;Mwanza;ergonomic chair;1;480,000;Cash;Rashid
+R20171;10/11/2026;Dar;3-Seater Sofa;4;1,450,000;Tigo Pesa;Elias
+R20080;21/11/2026;Dar;TV Stand;4;TSh 410,000;Card;Rehema
+R20336;11/11/2026;mwanza;FILING CABINET;2;TZS 350,000;mpesa;Rashid
+R20211;16/11/2026;Dar;bedside table;1;180000;Tigo Pesa;Rashid
+R20126;28/11/2026;DSM Mikocheni;BEDSIDE TABLE;1;TZS 180,000;cash;Elias
+R20041;29/11/2026;ARUSHA;Coffee Table;1;320,000;cash;Asha
+R20120;07/11/2026;ARUSHA;armchair;1;520000;Tigo Pesa;Peter
+R20399;18-11-26;DSM Mikocheni;DINING CHAIR;1;140,000;cash;Salim
+R20082;01/12/2026;Dar;armchair;1;TSh 520,000;cash;Upendo
+R20045;27/11/2026;Mwanza;DINING CHAIR;4;TZS 140,000;Tigo Pesa;Asha
+R20272;13/11/2026;Dar;Patio Set 4-Piece;1;TSh 1,650,000;card;Amina
+R20219;22/11/2026;Arusha;Dining Chair;4;TZS 140,000;Card;Emmanuel
+R20314;10-11-26;ARUSHA;2-Seater Sofa;2;980,000;Tigo Pesa;Salim
+R20360;30/11/2026;mwanza;sideboard;1;760,000;Tigo Pesa;Grace
+R20091;17-11-26;mwanza;TV Stand;1;410,000;cash;Emmanuel
+R20227;01/12/2026;Mwanza;Queen Bed Frame;4;TZS 890,000;Cash;Rashid
+R20033;30/11/2026;ARUSHA;Dining Table 6 seater;1;TSh 1,350,000;Card;Neema
+R20047;17/11/2026;DSM Mikocheni;2 seater sofa;1;980,000;Cash;Peter
+R20055;08/11/2026;Arusha;SIDEBOARD;2;TSh 760,000;M-Pesa;Elias
+R20184;05-12-26;Dar;3-Seater Sofa;1;1,450,000;CASH;Emmanuel
+R20122;11/11/2026;Arusha;sun lounger;4;380,000;cash;Asha
+R20001;17-11-26;Mwanza;queen bed frame;4;890,000;mpesa;Grace
+R20136;18/11/2026;DSM Mikocheni;Office Desk;1;620,000;cash;Daudi
+R20390;05/12/2026;Dar;Bedside Table;1;180,000;mpesa;Rashid
+R20253;11-11-26;mwanza;ergonomic chair;1;TZS 480,000;Tigo Pesa;Grace
+R20196;01/12/2026;Dar;Garden Bench;2;430,000;M-Pesa;Upendo
+R20280;12/11/2026;ARUSHA;DINING TABLE 6-SEATER;2;TSh 1,350,000;mpesa;Hassan
+R20125;23-11-26;Dar;armchair;1;520,000;Cash;Hassan
+R20008;23/11/2026;mwanza;Dining Table 6 seater;1;1350000;mpesa;Emmanuel
+R20014;06/12/2026;DSM Mikocheni;ARMCHAIR;4;520,000;card;Emmanuel
+R20195;29/11/2026;DSM Mikocheni;bar stool;1;TSh 120,000;CASH;Rehema
+R20228;01/12/2026;DSM Mikocheni;ergonomic chair;2;TZS 480,000;CASH;Grace
+R20043;02/12/2026;ARUSHA;COFFEE TABLE;1;TSh 320,000;Card;Mwajuma
+R20070;28/11/2026;Mwanza;king bed frame;4;TZS 1,150,000;mpesa;Joseph
+R20034;20-11-26;mwanza;KING BED FRAME;2;TSh 1,150,000;Cash;Amina
+R20285;07/11/2026;Dar;BEDSIDE TABLE;1;TZS 180,000;M-Pesa;Upendo
+R20347;13-11-26;mwanza;Sideboard;4;TZS 760,000;M-Pesa;Emmanuel
+R20363;11/11/2026;Mwanza;bar stool;2;120,000;Card;Zawadi
+R20260;07/11/2026;Mwanza;bookshelf;4;390000;card;Asha
+R20240;19/11/2026;Mwanza;Queen Bed Frame;4;TSh 890,000;M-Pesa;Halima
+R20323;01/12/2026;DSM Mikocheni;sideboard;1;760,000;mpesa;Halima
+R20032;03/12/2026;mwanza;garden bench;1;TSh 430,000;Card;Hassan
+R20011;27-11-26;Arusha;GARDEN BENCH;1;430,000;Cash;Emmanuel
+R20281;18/11/2026;ARUSHA;QUEEN BED FRAME;1;TZS 890,000;mpesa;Baraka
+R20351;20/11/2026;ARUSHA;COFFEE TABLE;1;TZS 320,000;card;Hassan
+R20081;20/11/2026;DSM Mikocheni;coffee table;4;TZS 320,000;CASH;Emmanuel
+R20290;26/11/2026;ARUSHA;BOOKSHELF;4;TSh 390,000;Cash;Amina
+R20101;12/11/2026;mwanza;2 seater Sofa;4;980,000;cash;Baraka
+R20060;22/11/2026;Mwanza;Armchair;4;520,000;M-Pesa;Elias
+R20087;23/11/2026;Arusha;Dining Table 6-Seater;1;TSh 1,350,000;CASH;Fatuma
+R20040;13/11/2026;Arusha;Filing Cabinet;2;350,000;card;Halima
+R20134;28/11/2026;ARUSHA;DRESSING TABLE;1;TSh 540,000;Card;Upendo
+R20407;17/11/2026;DSM Mikocheni;ARMCHAIR;4;TZS 520,000;CASH;Juma
+R20242;24/11/2026;mwanza;Office Desk;1;620000;M-Pesa;Salim
+R20377;16-11-26;Dar;Side Table;1;TZS 150,000;M-Pesa;Grace
+R20356;23-11-26;ARUSHA;dining table 6-seater;1;TSh 1,350,000;mpesa;Peter
+R20306;10-11-26;Arusha;Patio Set 4-Piece;2;1,650,000;mpesa;Neema
+R20263;09/11/2026;Arusha;filing cabinet;1;TZS 350,000;mpesa;Amina
+R20161;13/11/2026;ARUSHA;Bar Stool;1;120,000;mpesa;Juma
+R20141;04-12-26;Mwanza;garden bench;1;430,000;M-Pesa;Daudi
+R20386;24-11-26;mwanza;armchair;1;TSh 520,000;CASH;Upendo
+R20181;02-12-26;Arusha;garden bench;2;TSh 430,000;Cash;Fatuma
+R20262;20/11/2026;Arusha;Dressing Table;1;;Cash;Rehema
+R20213;21/11/2026;mwanza;BEDSIDE TABLE;2;TZS 180,000;Card;Emmanuel
+R20065;23-11-26;DSM Mikocheni;Side Table;1;TZS 150,000;card;Emmanuel
+R20385;07-11-26;Dar;DINING CHAIR;1;TZS 140,000;Tigo Pesa;Upendo
+R20042;14/11/2026;ARUSHA;sun lounger;2;TSh 380,000;card;Daudi
+R20258;12/11/2026;Dar;Patio Set 4 Piece;0;1650000;cash;Hassan
+R20316;03/12/2026;mwanza;Ergonomic Chair;4;480,000;CASH;Mwajuma
+R20102;06/12/2026;mwanza;TV Stand;1;410,000;cash;Rashid
+R20232;16/11/2026;Dar;OFFICE DESK;1;TSh 620,000;CASH;Fatuma
+R20010;07/11/2026;Mwanza;OFFICE DESK;1;620,000;Cash;Hassan
+R20116;04/12/2026;Mwanza;bookshelf;4;390000;mpesa;Zawadi
+R20358;27/11/2026;Dar;Bedside Table;0;TZS 180,000;cash;Rehema
+R20409;12-11-26;Arusha;tv stand;1;410000;CASH;Rashid
+R20190;12/11/2026;mwanza;ERGONOMIC CHAIR;2;TSh 480,000;CASH;Zawadi
+R20156;22-11-26;ARUSHA;3 seater Sofa;1;free;Card;Fatuma
+R20064;14/11/2026;Mwanza;2 Seater Sofa;4;980,000;M-Pesa;Juma
+R20075;21/11/2026;DSM Mikocheni;BOOKSHELF;1;390,000;Card;Rashid
+R20300;23/11/2026;Arusha;PATIO SET 4-PIECE;4;TZS 1,650,000;mpesa;Halima
+R20359;05-12-26;Mwanza;Office Desk;1;TSh 620,000;M-Pesa;Daudi
+R20232;16/11/2026;Dar;OFFICE DESK;1;TSh 620,000;CASH;Fatuma
+R20131;16/11/2026;ARUSHA;Bar Stool;1;TZS 120,000;CASH;Fatuma
+R20046;24-11-26;Dar;Patio Set 4-Piece;1;1,650,000;M-Pesa;Daudi
+R20343;13/11/2026;Arusha;Wardrobe 3-Door;1;TZS 1,280,000;Tigo Pesa;Hassan
+R20044;09-11-26;Dar;patio set 4-piece;4;TZS 1,650,000;Cash;Daudi
+R20274;25-11-26;Dar;Ergonomic Chair;1;TZS 480,000;cash;Peter
+R20382;03-12-26;DSM Mikocheni;OFFICE DESK;1;TZS 620,000;CASH;Salim
+R20395;12/11/2026;mwanza;Armchair;1;520000;M-Pesa;Juma
+R20332;22/11/2026;Dar;ARMCHAIR;1;TZS 520,000;Tigo Pesa;Emmanuel
+R20401;26-11-26;DSM Mikocheni;ERGONOMIC CHAIR;4;480,000;M-Pesa;Elias
+R20405;04-12-26;Dar;Sideboard;1;760,000;cash;Neema
+R20030;14-11-26;mwanza;patio set 4 piece;2;1650000;Cash;Joseph
+R20163;01/12/2026;Dar;wardrobe 3-door;1;TZS 1,280,000;Tigo Pesa;Fatuma
+R20368;08-11-26;DSM Mikocheni;3 seater sofa;2;TSh 1,450,000;Card;Hassan
+R20095;13/11/2026;DSM Mikocheni;Garden Bench;4;TZS 430,000;CASH;Neema
+R20160;03/12/2026;Mwanza;Office Desk;1;TSh 620,000;mpesa;Upendo
+R20256;04/12/2026;Mwanza;king bed frame;2;TSh 1,150,000;mpesa;Peter
+R20417;05/12/2026;Dar;DINING TABLE 6-SEATER;4;TZS 1,350,000;M-Pesa;Mwajuma
+R20106;15-11-26;Dar;SIDEBOARD;1;TSh 760,000;M-Pesa;Juma
+R20203;17/11/2026;ARUSHA;Side Table;1;TSh 150,000;Cash;Neema
+R20158;30-11-26;Arusha;DINING CHAIR;1;TZS 140,000;cash;Halima
+R20075;21/11/2026;DSM Mikocheni;BOOKSHELF;1;390,000;Card;Rashid
+R20115;27-11-26;ARUSHA;3 Seater Sofa;1;TSh 1,450,000;card;Salim
+R20354;02/12/2026;Dar;TV Stand;1;410,000;Tigo Pesa;Hassan
+R20231;24-11-26;Dar;sideboard;1;760,000;Card;Emmanuel
+R20248;08/11/2026;ARUSHA;Dressing Table;1;TZS 540,000;Tigo Pesa;Amina
+R20372;12/11/2026;Dar;2-Seater Sofa;1;TSh 980,000;CASH;Halima
+R20088;05/12/2026;Dar;Bedside Table;0;TZS 180,000;cash;Asha
+R20155;26/11/2026;Arusha;dining table 6 seater;1;TZS 1,350,000;cash;Elias
+R20353;18-11-26;Dar;Ergonomic Chair;1;TSh 480,000;mpesa;Peter
+R20006;03/12/2026;DSM Mikocheni;DINING CHAIR;1;TZS 140,000;cash;Zawadi
+R20267;22-11-26;Mwanza;OFFICE DESK;1;620,000;Cash;Baraka
+R20025;17/11/2026;Mwanza;Sideboard;1;TSh 760,000;Cash;Baraka
+R20233;01/12/2026;Mwanza;3-SEATER SOFA;2;1450000;cash;Upendo
+R20345;20-11-26;Dar;2 Seater Sofa;1;980000;M-Pesa;Amina
+R20362;29-11-26;Dar;TV Stand;1;410000;Cash;Joseph
+R20348;25/11/2026;ARUSHA;Bar Stool;1;120,000;mpesa;Asha
+R20250;23/11/2026;ARUSHA;tv stand;1;410000;Cash;Peter
+R20002;20/11/2026;DSM Mikocheni;OFFICE DESK;2;TSh 620,000;cash;Joseph
+R20111;07/11/2026;Mwanza;tv stand;1;TZS 410,000;cash;Elias
+R20016;24-11-26;ARUSHA;SIDEBOARD;1;TSh 760,000;cash;Rehema
+R20098;24-11-26;ARUSHA;ERGONOMIC CHAIR;1;480,000;Card;Upendo
+R20149;02/12/2026;Dar;TV Stand;2;410000;Card;Baraka
+R20187;09/11/2026;mwanza;sun lounger;1;TZS 380,000;mpesa;Daudi
+R20138;12/11/2026;Arusha;wardrobe 3-door;1;1,280,000;mpesa;Amina
+R20403;23-11-26;ARUSHA;Dining Chair;1;140,000;Tigo Pesa;Juma
+R20157;16-11-26;ARUSHA;armchair;1;520000;Tigo Pesa;Zawadi
+R20210;16/11/2026;ARUSHA;KING BED FRAME;1;1150000;Card;Grace
+R20104;06-12-26;DSM Mikocheni;dressing table;1;540,000;CASH;Peter
+R20282;07-11-26;ARUSHA;dressing table;2;540,000;Tigo Pesa;Juma
+R20225;05/12/2026;mwanza;Garden Bench;4;TSh 430,000;M-Pesa;Joseph
+R20119;11-11-26;Arusha;bookshelf;1;390000;Cash;Amina
+R20342;06-12-26;DSM Mikocheni;table;4;760,000;CASH;Halima
+R20179;03/12/2026;ARUSHA;KING BED FRAME;2;1,150,000;M-Pesa;Rehema
+R20307;11/11/2026;DSM Mikocheni;Dressing Table;4;TSh 540,000;Card;Salim
+R20305;09/11/2026;Arusha;Bookshelf;1;TZS 390,000;mpesa;Mwajuma
+R20398;23/11/2026;Arusha;3 seater sofa;1;TZS 1,450,000;mpesa;Asha
+R20212;29-11-26;mwanza;filing cabinet;1;350,000;cash;Asha
+R20031;22-11-26;ARUSHA;Side Table;1;TZS 150,000;Tigo Pesa;Rehema
+R20167;10/11/2026;Dar;BOOKSHELF;1;TZS 390,000;Tigo Pesa;Juma
+R20100;29-11-26;mwanza;ERGONOMIC CHAIR;1;TZS 480,000;Card;Grace
+R20243;30/11/2026;Mwanza;Side Table;1;150000;M-Pesa;Amina
+R20413;18-11-26;ARUSHA;GARDEN BENCH;2;TSh 430,000;card;Joseph
+R20286;21/11/2026;DSM Mikocheni;BOOKSHELF;1;390000;mpesa;Neema
+R20099;25-11-26;mwanza;tv stand;1;410,000;Card;Juma
+R20110;06/12/2026;ARUSHA;WARDROBE 3-DOOR;-2;1,280,000;cash;Daudi
+R20151;15-11-26;Dar;Coffee Table;4;320,000;Card;Rashid
+R20057;15/11/2026;Mwanza;BEDSIDE TABLE;1;TZS 180,000;M-Pesa;Rehema
+R20266;03-12-26;ARUSHA;BAR STOOL;4;TZS 120,000;Cash;Rashid
+R20022;30-11-26;Arusha;Dining Chair;2;140,000;Tigo Pesa;Fatuma
+R20370;30-11-26;Dar;Filing Cabinet;1;350000;CASH;Grace
+R20024;02/12/2026;ARUSHA;ERGONOMIC CHAIR;2;480000;M-Pesa;Grace
+R20027;11/11/2026;Dar;DINING CHAIR;4;TZS 140,000;card;Amina
+R20067;16/11/2026;DSM Mikocheni;3-Seater Sofa;1;TZS 1,450,000;card;Grace
+R20037;05-12-26;ARUSHA;3 Seater Sofa;1;TZS 1,450,000;M-Pesa;Rehema
+R20063;30/11/2026;Dar;WARDROBE 3-DOOR;2;1,280,000;cash;Halima
+R20276;04/12/2026;DSM Mikocheni;DINING CHAIR;4;TSh 140,000;cash;Asha
+R20348;25/11/2026;ARUSHA;Bar Stool;1;120,000;mpesa;Asha
+R20021;11/11/2026;Arusha;3 seater sofa;1;1,450,000;Cash;Rashid
+R20201;11/11/2026;Mwanza;king bed frame;1;TSh 1,150,000;Tigo Pesa;Peter
+R20186;02/12/2026;Mwanza;ARMCHAIR;1;520,000;CASH;Juma
+R20147;25/11/2026;DSM Mikocheni;Filing Cabinet;1;TSh 350,000;mpesa;Rehema
+R20089;28/11/2026;mwanza;Queen Bed Frame;4;TZS 890,000;Tigo Pesa;Grace
+R20153;23-11-26;Dar;SUN LOUNGER;1;380,000;Cash;Hassan
+R20096;15-11-26;DSM Mikocheni;misc item;4;;mpesa;Fatuma
+R20009;05/12/2026;ARUSHA;Bar Stool;1;TZS 120,000;M-Pesa;Mwajuma
+R20107;29/11/2026;mwanza;Filing Cabinet;1;TZS 350,000;cash;Upendo
+R20196;01/12/2026;Dar;Garden Bench;2;430,000;M-Pesa;Upendo
+R20076;01/12/2026;mwanza;dining table 6-seater;2;TZS 1,350,000;card;Neema
+R20235;12-11-26;mwanza;PATIO SET 4-PIECE;1;TZS 1,650,000;CASH;Baraka
+R20061;23/11/2026;Mwanza;Sun Lounger;1;TZS 380,000;M-Pesa;Zawadi
+R20140;12/11/2026;Mwanza;Dining Table 6 Seater;4;1,350,000;M-Pesa;Rashid
+R20083;24-11-26;Dar;OFFICE DESK;1;620,000;Card;Baraka
+R20049;30-11-26;mwanza;QUEEN BED FRAME;1;890,000;Card;Upendo
+R20283;29/11/2026;ARUSHA;3-SEATER SOFA;1;1450000;M-Pesa;Zawadi
+R20355;11/11/2026;DSM Mikocheni;bookshelf;1;TSh 390,000;card;Peter
+R20168;18/11/2026;ARUSHA;Side Table;2;150,000;Tigo Pesa;Juma
+R20109;16/11/2026;Dar;tv stand;1;410000;cash;Emmanuel
+R20019;24/11/2026;Arusha;Armchair;1;TSh 520,000;mpesa;Zawadi
+R20114;06/12/2026;DSM Mikocheni;3-seater sofa;1;TSh 1,450,000;CASH;Grace
+R20056;02/12/2026;Dar;2-seater sofa;1;980,000;mpesa;Hassan
+R20402;09-11-26;Arusha;Dining Chair;4;140,000;CASH;Peter
+R20320;09-11-26;Arusha;3-SEATER SOFA;1;TZS 1,450,000;mpesa;Halima
+R20374;09-11-26;mwanza;coffee table;1;320000;CASH;Hassan
+R20252;06/12/2026;Dar;DRESSING TABLE;1;TZS 540,000;CASH;Halima
+R20166;09/11/2026;mwanza;2 seater Sofa;1;980,000;M-Pesa;Rashid
+R20029;25/11/2026;ARUSHA;SUN LOUNGER;1;380,000;M-Pesa;Fatuma
+R20239;08-11-26;DSM Mikocheni;Garden Bench;4;430000;Card;Rashid
+R20144;29-11-26;mwanza;QUEEN BED FRAME;4;890,000;mpesa;Hassan
+R20251;01/12/2026;DSM Mikocheni;Bedside Table;2;180,000;card;Joseph
+R20103;27-11-26;ARUSHA;bedside table;4;TZS 180,000;card;Neema
+R20092;28/11/2026;Arusha;side table;4;150,000;Tigo Pesa;Peter
+R20289;13/11/2026;Arusha;PATIO SET 4-PIECE;1;1650000;Tigo Pesa;Grace
+R20178;29-11-26;Dar;BOOKSHELF;1;390000;CASH;Rehema
+R20048;19/11/2026;Mwanza;king bed frame;1;1,150,000;M-Pesa;Rashid
+R20108;19/11/2026;ARUSHA;filing cabinet;1;TZS 350,000;M-Pesa;Mwajuma
+R20264;12-11-26;ARUSHA;SIDE TABLE;4;TZS 150,000;CASH;Amina
+R20123;06/12/2026;DSM Mikocheni;3-seater sofa;2;TSh 1,450,000;mpesa;Rehema
+R20105;08-11-26;Dar;Wardrobe 3 Door;2;1,280,000;mpesa;Halima
+R20365;29/11/2026;Dar;Office Desk;2;TZS 620,000;Tigo Pesa;Juma
+R20035;18/11/2026;Dar;TV Stand;1;410000;mpesa;Elias
+R20268;19/11/2026;DSM Mikocheni;wardrobe 3 door;1;1280000;CASH;Fatuma
+R20404;24-11-26;ARUSHA;bedside table;1;TZS 180,000;Cash;Rashid
+R20257;18/11/2026;Mwanza;Coffee Table;1;TSh 320,000;mpesa;Rashid
+R20338;15/11/2026;Arusha;dining table 6-seater;4;1,350,000;Card;Emmanuel
+R20152;09/11/2026;Mwanza;KING BED FRAME;4;1,150,000;mpesa;Daudi
+R20269;03/12/2026;Mwanza;Bedside Table;1;TZS 180,000;Tigo Pesa;Elias
+R20244;10-11-26;Arusha;Side Table;2;150000;mpesa;Hassan
+R20127;25/11/2026;Mwanza;3-SEATER SOFA;1;1,450,000;M-Pesa;Halima
+R20164;23/11/2026;DSM Mikocheni;ergonomic chair;1;480000;Card;Asha
+R20117;01-12-26;ARUSHA;SUN LOUNGER;1;380,000;M-Pesa;Salim
+R20333;23/11/2026;Dar;dressing table;4;TSh 540,000;M-Pesa;Joseph
+R20139;16/11/2026;Mwanza;wardrobe 3-door;2;TZS 1,280,000;cash;Grace
+R20059;07/11/2026;Arusha;DINING CHAIR;1;140000;Cash;Joseph
+R20291;13/11/2026;Arusha;Queen Bed Frame;1;TZS 890,000;Tigo Pesa;Rashid
+R20017;30-11-26;Arusha;sideboard;2;TZS 760,000;Tigo Pesa;Amina
+R20055;08/11/2026;Arusha;SIDEBOARD;2;TSh 760,000;M-Pesa;Elias
+R20224;29-11-26;mwanza;misc item;1;TSh 150,000;cash;Juma
+R20038;11-11-26;Arusha;side table;;TSh 150,000;card;Asha
+R20214;25-11-26;Mwanza;Wardrobe 3-Door;1;TZS 1,280,000;Card;Mwajuma
+R20387;16-11-26;Dar;tv stand;1;TZS 410,000;M-Pesa;Amina
+R20315;01/12/2026;Arusha;Dining Chair;1;140,000;Card;Emmanuel
+R20293;08/11/2026;Mwanza;Bar Stool;1;120000;mpesa;Mwajuma
+R20066;29/11/2026;Dar;Side Table;1;150000;Card;Asha
+R20142;14/11/2026;Mwanza;FILING CABINET;1;350,000;cash;Elias
+R20236;06/12/2026;Arusha;Coffee Table;1;320000;card;Fatuma
+R20265;26/11/2026;Dar;2-seater sofa;1;980000;Card;Rehema
+R20216;02/12/2026;Arusha;SIDE TABLE;1;150,000;Tigo Pesa;Grace
+R20255;06/12/2026;Arusha;DINING TABLE 6-SEATER;1;1,350,000;Tigo Pesa;Fatuma
+R20176;06/12/2026;Arusha;king bed frame;1;1,150,000;CASH;Neema
+R20303;03-12-26;DSM Mikocheni;GARDEN BENCH;1;TZS 430,000;card;Mwajuma
+R20094;26/11/2026;Dar;Garden Bench;1;TZS 430,000;M-Pesa;Rehema
+R20295;10/11/2026;ARUSHA;TV Stand;1;410000;Card;Asha
+R20079;04-12-26;Dar;wardrobe 3-door;1;1280000;Card;Joseph
+R20420;14/11/2026;mwanza;BOOKSHELF;2;390,000;cash;Amina
+R20159;12/11/2026;Dar;2-SEATER SOFA;1;TZS 980,000;cash;Zawadi
+R20371;22-11-26;mwanza;Coffee Table;1;TZS 320,000;Card;Peter
+R20172;17/11/2026;Mwanza;KING BED FRAME;1;TSh 1,150,000;card;Daudi
+R20384;05/12/2026;Arusha;Ergonomic Chair;4;480,000;cash;Juma
+R20324;17/11/2026;Dar;Wardrobe 3 Door;2;TZS 1,280,000;mpesa;Daudi
+R20146;12/11/2026;mwanza;bar stool;1;120000;mpesa;Emmanuel
+R20301;07/11/2026;DSM Mikocheni;filing cabinet;4;350,000;Cash;Emmanuel
+R20215;08/11/2026;Dar;office desk;1;TZS 620,000;M-Pesa;Mwajuma
+R20050;18/11/2026;DSM Mikocheni;patio set 4-piece;1;1,650,000;CASH;Upendo
+R20397;24-11-26;ARUSHA;Dressing Table;2;TZS 540,000;Cash;Fatuma
+R20361;28-11-26;Mwanza;Patio Set 4-Piece;1;1650000;Tigo Pesa;Fatuma
+R20311;06/12/2026;Arusha;3 seater sofa;4;1450000;Card;Rehema
+R20419;10-11-26;Dar;Dining Table 6 Seater;4;TZS 1,350,000;CASH;Elias
+R20051;30/11/2026;Mwanza;wardrobe 3-door;1;TZS 1,280,000;card;Upendo
+R20373;06/12/2026;ARUSHA;patio set 4 piece;2;TZS 1,650,000;Tigo Pesa;Rehema
+R20313;;Arusha;king bed frame;1;TSh 1,150,000;Cash;Salim
+R20205;23/11/2026;ARUSHA;dressing table;2;TSh 540,000;Card;Joseph
+R20391;07-11-26;Dar;patio set 4-piece;4;TZS 1,650,000;cash;Neema
+R20396;17/11/2026;ARUSHA;garden bench;1;430000;Card;Grace
+R20143;23/11/2026;DSM Mikocheni;Dining Chair;1;140,000;Cash;Hassan
+R20058;23-11-26;mwanza;SIDEBOARD;1;TSh 760,000;CASH;Amina
+R20299;16-11-26;mwanza;office desk;1;620000;card;Hassan
+R20330;03/12/2026;DSM Mikocheni;KING BED FRAME;1;1,150,000;Tigo Pesa;Peter
+R20086;28/11/2026;ARUSHA;tv stand;1;410000;Tigo Pesa;Joseph
+R20170;18-11-26;Dar;Patio Set 4 Piece;1;1,650,000;M-Pesa;Grace
+R20393;15-11-26;Arusha;Coffee Table;1;TZS 320,000;M-Pesa;Neema
+R20364;02/12/2026;Dar;dining chair;1;TZS 140,000;mpesa;Salim
+R20328;25/11/2026;Dar;Wardrobe 3-Door;1;TSh 1,280,000;cash;Salim
+R20310;18/11/2026;Dar;BEDSIDE TABLE;1;180,000;Cash;Grace
+R20185;17/11/2026;Mwanza;3 Seater Sofa;2;TSh 1,450,000;Card;Halima
+R20028;05/12/2026;DSM Mikocheni;coffee table;4;320,000;card;Emmanuel
+R20204;24/11/2026;mwanza;garden bench;1;TSh 430,000;card;Salim
+R20322;28/11/2026;Mwanza;Dressing Table;4;540,000;cash;Elias
+R20207;07/11/2026;Arusha;Queen Bed Frame;1;890,000;cash;Zawadi
+R20254;30/11/2026;DSM Mikocheni;queen bed frame;1;890,000;Cash;Halima
+R20015;24-11-26;Arusha;Garden Bench;1;TZS 430,000;Tigo Pesa;Juma
+R20145;23/11/2026;Mwanza;BEDSIDE TABLE;1;180,000;cash;Rehema
+R20026;29/11/2026;mwanza;office desk;1;TZS 620,000;Card;Elias
+R20411;02-12-26;mwanza;Wardrobe 3-Door;2;1280000;cash;Juma
+R20177;13-11-26;Mwanza;filing cabinet;1;TZS 350,000;mpesa;Peter
+R20366;02/12/2026;mwanza;SIDEBOARD;0;TSh 760,000;Tigo Pesa;Amina
+R20165;17/11/2026;Dar;DINING CHAIR;1;TZS 140,000;Cash;Daudi
+R20198;27-11-26;DSM Mikocheni;SUN LOUNGER;4;380,000;Cash;Grace
+R20137;12-11-26;ARUSHA;dining table 6 seater;1;TZS 1,350,000;CASH;Halima
+R20132;30-11-26;Mwanza;COFFEE TABLE;1;TSh 320,000;CASH;Rehema
+R20369;20/11/2026;Arusha;Dressing Table;1;540000;Tigo Pesa;Daudi
+R20341;29/11/2026;ARUSHA;2 seater sofa;1;980000;Tigo Pesa;Upendo
+R20275;25-11-26;Mwanza;Bar Stool;1;120000;Tigo Pesa;Fatuma
+R20068;15/11/2026;Dar;Bedside Table;1;TZS 180,000;Tigo Pesa;Hassan
+R20238;04-12-26;Arusha;queen bed frame;4;890000;Cash;Hassan
+R20411;02-12-26;mwanza;Wardrobe 3-Door;2;1280000;cash;Juma
+R20414;28/11/2026;Arusha;QUEEN BED FRAME;1;890000;CASH;Rehema
+R20297;15/11/2026;Dar;DRESSING TABLE;2;540,000;Cash;Emmanuel
+R20334;11/11/2026;DSM Mikocheni;TV STAND;1;410000;Cash;Upendo
+R20090;18-11-26;ARUSHA;filing cabinet;2;350000;card;Asha
+R20257;18/11/2026;Mwanza;Coffee Table;1;TSh 320,000;mpesa;Rashid
+R20279;20/11/2026;DSM Mikocheni;2 seater sofa;1;980000;cash;Amina
+R20197;15/11/2026;Arusha;SIDEBOARD;1;760,000;Cash;Daudi
+R20128;02/12/2026;ARUSHA;coffee table;1;TZS 320,000;M-Pesa;Elias
+R20220;19-11-26;Arusha;BAR STOOL;2;TZS 120,000;card;Mwajuma
+R20129;14/11/2026;Arusha;GARDEN BENCH;1;TZS 430,000;card;Halima
+R20261;15/11/2026;Mwanza;patio set 4 piece;2;1,650,000;card;Daudi
+R20222;18/11/2026;ARUSHA;SIDEBOARD;1;TSh 760,000;Card;Rehema
+R20188;10/11/2026;Dar;Dining Table 6-Seater;2;TSh 1,350,000;Card;Baraka
+R20223;18/11/2026;mwanza;Armchair;2;520000;Tigo Pesa;Neema
+R20376;13-11-26;ARUSHA;OFFICE DESK;2;TSh 620,000;Tigo Pesa;Hassan
+R20208;30/11/2026;mwanza;tv stand;1;TSh 410,000;Card;Upendo
+R20302;17-11-26;Mwanza;3-Seater Sofa;2;TSh 1,450,000;M-Pesa;Hassan
+R20329;15/11/2026;mwanza;bar stool;1;120000;cash;Upendo
+R20327;23-11-26;DSM Mikocheni;BAR STOOL;1;120,000;Tigo Pesa;Grace
+R20326;02/12/2026;mwanza;bookshelf;2;TZS 390,000;M-Pesa;Neema
+R20337;17-11-26;Arusha;QUEEN BED FRAME;1;TSh 890,000;Card;Rehema
+R20292;03/12/2026;ARUSHA;SIDEBOARD;2;760000;Card;Amina
+R20130;03-12-26;Arusha;QUEEN BED FRAME;1;890,000;Tigo Pesa;Asha
+R20346;45/13/2026;mwanza;3 seater sofa;2;TSh 1,450,000;Cash;Mwajuma
+R20020;04/12/2026;Arusha;dining table 6-seater;4;1,350,000;cash;Mwajuma
+R20074;21/11/2026;mwanza;COFFEE TABLE;2;320,000;cash;Rehema
+R20277;24/11/2026;ARUSHA;Bedside Table;2;TZS 180,000;M-Pesa;Zawadi
+R20321;15/11/2026;Dar;SIDEBOARD;1;TZS 760,000;cash;Upendo
+R20078;29-11-26;Arusha;sun lounger;4;TZS 380,000;cash;Joseph
+R20383;28-11-26;Mwanza;Dining Table 6 Seater;4;TSh 1,350,000;Tigo Pesa;Hassan
+R20271;16-11-26;DSM Mikocheni;Office Desk;2;TSh 620,000;CASH;Peter
+R20005;13-11-26;ARUSHA;three seater Sofa;2;1450000;card;Baraka
+R20053;26/11/2026;Mwanza;2-Seater Sofa;4;980,000;Tigo Pesa;Peter
+R20189;25/11/2026;DSM Mikocheni;dressing table;4;TSh 540,000;Tigo Pesa;Upendo
+R20023;15/11/2026;DSM Mikocheni;BEDSIDE TABLE;1;180000;CASH;Upendo
+R20309;25-11-26;Mwanza;queen bed frame;1;free;CASH;Daudi
+R20072;10/11/2026;Dar;SIDE TABLE;1;TZS 150,000;cash;Joseph
+R20199;04-12-26;Mwanza;Filing Cabinet;1;TSh 350,000;M-Pesa;Elias
+R20192;24-11-26;mwanza;SIDE TABLE;2;150,000;card;Salim
+R20241;14-11-26;DSM Mikocheni;DINING TABLE 6-SEATER;1;1,350,000;cash;Baraka
+R20298;06/12/2026;Dar;SIDEBOARD;1;TSh 760,000;cash;Halima
+R20069;07/11/2026;Dar;Filing Cabinet;4;350,000;cash;Peter
+R20191;27-11-26;DSM Mikocheni;FILING CABINET;1;350000;cash;Salim
+R20273;09/11/2026;DSM Mikocheni;SUN LOUNGER;1;TZS 380,000;cash;Elias
+R20062;11/11/2026;ARUSHA;ARMCHAIR;1;TZS 520,000;Card;Baraka
+R20344;11/11/2026;ARUSHA;Bar Stool;4;120,000;Tigo Pesa;Zawadi
+R20318;28-11-26;mwanza;bedside table;1;TSh 180,000;mpesa;Joseph
+R20415;25/11/2026;DSM Mikocheni;coffee table;1;320,000;mpesa;Emmanuel
+R20039;16/11/2026;DSM Mikocheni;TV Stand;2;TSh 410,000;cash;Grace
+R20246;21/11/2026;Dar;BOOKSHELF;1;TZS 390,000;Tigo Pesa;Amina
+R20230;08-11-26;Arusha;sun lounger;4;380000;Cash;Baraka
+R20036;05/12/2026;Dar;COFFEE TABLE;1;TZS 320,000;card;Emmanuel
+R20416;10/11/2026;DSM Mikocheni;Coffee Table;4;TZS 320,000;CASH;Fatuma
+R20400;08-11-26;Mwanza;SUN LOUNGER;1;TZS 380,000;mpesa;Juma
+R20410;02/12/2026;ARUSHA;garden bench;1;430000;Tigo Pesa;Joseph
+R20004;25-11-26;Arusha;ARMCHAIR;1;TZS 520,000;M-Pesa;Amina
+R20018;13-11-26;Dar;Dining Table 6 Seater;2;TSh 1,350,000;mpesa;Rehema
+R20229;27-11-26;mwanza;Side Table;4;TSh 150,000;Card;Rehema
+R20154;12/11/2026;ARUSHA;queen bed frame;4;890000;card;Rehema
+R20381;20-11-26;Arusha;bookshelf;2;390000;Tigo Pesa;Amina
