@@ -1,0 +1,28 @@
+Quality checks:
+  [PASS] web_orders: every row accounted for: 774 read = 736 clean + 38 rejected + 0 unmatched
+  [PASS] showroom_sales: every row accounted for: 429 read = 403 clean + 26 rejected + 0 unmatched
+  [PASS] payments: every row accounted for: 1072 read = 1020 clean + 6 rejected + 46 unmatched
+  [PASS] No broken links between tables: 0 broken links
+  [PASS] No zero or negative sales: 0 bad rows
+  [PASS] Database revenue matches cleaned data: 1,036,727,000 vs 1,036,727,000 TZS
+  [PASS] web_orders: error rate under 10%: 24 of 774 rows (3.1%)
+  [PASS] showroom_sales: error rate under 10%: 17 of 429 rows (4.0%)
+  [PASS] payments: error rate under 10%: 0 of 1072 rows (0.0%)
+  [PASS] Row count similar to last run: 2275 rows now, 2275 last time (+0%)
+
+Status: SUCCESS
+Result: 2,275 rows processed in 4.3 seconds (0.07 minutes).
+Quality checks:
+  [PASS] web_orders: every row accounted for: 774 read = 736 clean + 38 rejected + 0 unmatched
+  [PASS] showroom_sales: every row accounted for: 429 read = 403 clean + 26 rejected + 0 unmatched
+  [PASS] payments: every row accounted for: 1072 read = 1020 clean + 6 rejected + 46 unmatched
+  [PASS] No broken links between tables: 0 broken links
+  [PASS] No zero or negative sales: 0 bad rows
+  [PASS] Database revenue matches cleaned data: 1,036,727,000 vs 1,036,727,000 TZS
+  [PASS] web_orders: error rate under 10%: 24 of 774 rows (3.1%)
+  [PASS] showroom_sales: error rate under 10%: 17 of 429 rows (4.0%)
+  [PASS] payments: error rate under 10%: 0 of 1072 rows (0.0%)
+  [PASS] Row count similar to last run: 2275 rows now, 2275 last time (+0%)
+
+Status: SUCCESS
+Result: 2,275 rows processed in 77.5 seconds (1.29 minutes).
